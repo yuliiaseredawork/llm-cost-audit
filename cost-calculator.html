@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM Cost Calculator — Acme Timesheets</title>
+<style>
+  :root {
+    --bg: #0d0f14;
+    --surface: #161a22;
+    --surface-2: #1d222c;
+    --line: #272d3a;
+    --text: #e8ebf2;
+    --muted: #8891a6;
+    --accent: #3ddc97;
+    --warn: #ff8f6b;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  main { max-width: 940px; margin: 0 auto; }
+
+  h1 {
+    margin: 0 0 6px;
+    font-size: clamp(1.4rem, 5vw, 2rem);
+    letter-spacing: -0.02em;
+  }
+
+  .lede { margin: 0 0 28px; color: var(--muted); font-size: 0.95rem; }
+
+  h2 {
+    margin: 32px 0 14px;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  /* ---------- inputs ---------- */
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+    gap: 14px;
+  }
+
+  /* Flex column so inputs line up across a row even when labels differ in height. */
+  .field {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .field label {
+    display: block;
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-bottom: 8px;
+    line-height: 1.35;
+    flex: 1 0 auto;
+  }
+
+  .field .hint { display: block; color: #616a7d; font-size: 0.72rem; }
+
+  input[type="number"] {
+    width: 100%;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--text);
+    font: 600 1.15rem/1.2 inherit;
+    padding: 10px 12px;
+    -moz-appearance: textfield;
+  }
+
+  input[type="number"]:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(61, 220, 151, 0.16);
+  }
+
+  .sum-note {
+    margin: 12px 2px 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .sum-note.bad { color: var(--warn); }
+  .sum-note b { color: var(--accent); }
+  .sum-note.bad b { color: var(--warn); }
+
+  /* ---------- results ---------- */
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px;
+  }
+
+  .card.accent { border-color: rgba(61, 220, 151, 0.42); }
+
+  .card .tag {
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  .card .sub { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
+
+  .figure {
+    font-size: clamp(1.9rem, 8vw, 2.9rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    margin: 10px 0 2px;
+    font-variant-numeric: tabular-nums;
+    word-break: break-word;
+  }
+
+  .figure.accent { color: var(--accent); }
+
+  .per-req { font-size: 0.78rem; color: #616a7d; }
+
+  .savings {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px 18px;
+    margin-top: 10px;
+  }
+  .savings .pct {
+    font-size: clamp(1.2rem, 4vw, 1.6rem);
+    font-weight: 700;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ---------- breakdown ---------- */
+
+  .table-wrap { overflow-x: auto; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    min-width: 460px;
+  }
+
+  th, td {
+    text-align: right;
+    padding: 11px 10px;
+    border-bottom: 1px solid var(--line);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  th {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  th:first-child, td:first-child { text-align: left; }
+  tbody tr:last-child td { border-bottom: none; }
+  td.model { font-weight: 600; }
+  td.tier { color: var(--muted); font-size: 0.82rem; }
+
+  footer {
+    margin-top: 34px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-size: 0.72rem;
+    color: #5c6475;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 480px) {
+    body { padding: 18px 12px 36px; }
+    th, td { padding: 9px 8px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>LLM cost calculator</h1>
+  <p class="lede">
+    Scenario A runs every request on Opus with no caching. Scenario B routes by
+    difficulty and caches the static prefix. Everything recalculates as you type.
+  </p>
+
+  <h2>Traffic</h2>
+  <div class="grid">
+    <div class="field">
+      <label for="requests">Requests per day</label>
+      <input type="number" id="requests" value="3000" min="0" step="100" inputmode="numeric">
+    </div>
+    <div class="field">
+      <label for="inputTokens">
+        Average input tokens per request
+        <span class="hint">Variable part only — the static prefix below is added on top</span>
+      </label>
+      <input type="number" id="inputTokens" value="12000" min="0" step="100" inputmode="numeric">
+    </div>
+    <div class="field">
+      <label for="outputTokens">
+        Average output tokens per request
+        <span class="hint">What the model writes back</span>
+      </label>
+      <input type="number" id="outputTokens" value="260" min="0" step="10" inputmode="numeric">
+    </div>
+    <div class="field">
+      <label for="prefixTokens">
+        Static prefix, tokens
+        <span class="hint">System prompt + tool definitions, identical on every call</span>
+      </label>
+      <input type="number" id="prefixTokens" value="1650" min="0" step="50" inputmode="numeric">
+    </div>
+  </div>
+
+  <h2>Mix and caching</h2>
+  <div class="grid">
+    <div class="field">
+      <label for="shareTrivial">
+        Trivial, %
+        <span class="hint">Scenario B routes these to Haiku 4.5</span>
+      </label>
+      <input type="number" id="shareTrivial" value="25" min="0" max="100" step="1" inputmode="decimal">
+    </div>
+    <div class="field">
+      <label for="shareStandard">
+        Standard, %
+        <span class="hint">Scenario B routes these to Sonnet 5</span>
+      </label>
+      <input type="number" id="shareStandard" value="55" min="0" max="100" step="1" inputmode="decimal">
+    </div>
+    <div class="field">
+      <label for="shareHard">
+        Hard, %
+        <span class="hint">Scenario B keeps these on Opus 5</span>
+      </label>
+      <input type="number" id="shareHard" value="20" min="0" max="100" step="1" inputmode="decimal">
+    </div>
+    <div class="field">
+      <label for="cacheHit">
+        Cache hit rate, %
+        <span class="hint">Share of calls that read the prefix from cache instead of writing it</span>
+      </label>
+      <input type="number" id="cacheHit" value="80" min="0" max="100" step="1" inputmode="decimal">
+    </div>
+  </div>
+  <p class="sum-note" id="sumNote"></p>
+
+  <h2>Monthly cost, 30 days</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="tag">A — brute force</div>
+      <div class="sub">Everything on Opus 5, no cache</div>
+      <div class="figure" id="monthlyA">—</div>
+      <div class="per-req" id="perRequestA">&nbsp;</div>
+    </div>
+    <div class="card accent">
+      <div class="tag">B — optimized</div>
+      <div class="sub">Routed by tier, prefix cached</div>
+      <div class="figure accent" id="monthlyB">—</div>
+      <div class="per-req" id="perRequestB">&nbsp;</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:14px">
+    <div class="tag">You save</div>
+    <div class="savings">
+      <div class="figure accent" style="margin:6px 0 0" id="savedUsd">—</div>
+      <div class="pct" id="savedPct">—</div>
+    </div>
+    <div class="per-req" id="savedNote">&nbsp;</div>
+  </div>
+
+  <h2>Scenario B by model</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Share</th>
+          <th>Requests/day</th>
+          <th>Per request</th>
+          <th>Monthly</th>
+          <th>% of B</th>
+        </tr>
+      </thead>
+      <tbody id="breakdown"></tbody>
+    </table>
+  </div>
+
+  <footer>
+    Prices current as of 2026-08-08. Cached prefix is billed at 1.25&times; the input
+    price when written and 0.10&times; when read; a cache miss writes the entry, so the
+    prefix costs <code>hit&nbsp;&times;&nbsp;0.10 + (1&nbsp;&minus;&nbsp;hit)&nbsp;&times;&nbsp;1.25</code>.
+    Estimates only — the authority on real spend is costs.db.
+  </footer>
+</main>
+
+<script>
+"use strict";
+
+// Prices per 1M tokens. Current as of 2026-08-08.
+const PRICES = {
+  haiku:  { id: "claude-haiku-4-5-20251001", label: "Haiku 4.5",  input: 1, output: 5  },
+  sonnet: { id: "claude-sonnet-5",           label: "Sonnet 5",   input: 2, output: 10 },
+  opus:   { id: "claude-opus-5",             label: "Opus 5",     input: 5, output: 25 },
+};
+
+const CACHE_WRITE_MULTIPLIER = 1.25;
+const CACHE_READ_MULTIPLIER  = 0.10;
+const TOKENS_PER_PRICE_UNIT  = 1000000;
+const DAYS_PER_MONTH         = 30;
+
+// Scenario B routing: which tier goes to which model.
+const ROUTING = [
+  { tier: "trivial",  price: PRICES.haiku,  field: "shareTrivial"  },
+  { tier: "standard", price: PRICES.sonnet, field: "shareStandard" },
+  { tier: "hard",     price: PRICES.opus,   field: "shareHard"     },
+];
+
+const $ = (id) => document.getElementById(id);
+
+function readNumber(id, max) {
+  const value = parseFloat($(id).value);
+  if (!isFinite(value) || value < 0) return 0;
+  return max !== undefined ? Math.min(value, max) : value;
+}
+
+// Scenario A: no caching, so the prefix is charged in full on every call.
+function costUncached(price, prefix, input, output) {
+  return ((prefix + input) * price.input + output * price.output) / TOKENS_PER_PRICE_UNIT;
+}
+
+// Scenario B: the prefix is cached. A hit reads it at 0.10x, a miss writes it at 1.25x.
+function costCached(price, prefix, input, output, hitRate) {
+  const prefixMultiplier =
+    hitRate * CACHE_READ_MULTIPLIER + (1 - hitRate) * CACHE_WRITE_MULTIPLIER;
+  return (
+    input * price.input +
+    prefix * price.input * prefixMultiplier +
+    output * price.output
+  ) / TOKENS_PER_PRICE_UNIT;
+}
+
+function money(value) {
+  return "$" + value.toLocaleString("en-US", {
+    minimumFractionDigits: 2, maximumFractionDigits: 2,
+  });
+}
+
+function precise(value) {
+  return "$" + value.toLocaleString("en-US", {
+    minimumFractionDigits: 6, maximumFractionDigits: 6,
+  });
+}
+
+function whole(value) {
+  return value.toLocaleString("en-US", { maximumFractionDigits: 0 });
+}
+
+function recalculate() {
+  const requests = readNumber("requests");
+  const input    = readNumber("inputTokens");
+  const output   = readNumber("outputTokens");
+  const prefix   = readNumber("prefixTokens");
+  const hitRate  = readNumber("cacheHit", 100) / 100;
+
+  const shares = ROUTING.map((route) => readNumber(route.field, 100));
+  const shareSum = shares.reduce((total, share) => total + share, 0);
+
+  const note = $("sumNote");
+  if (Math.abs(shareSum - 100) < 0.001) {
+    note.className = "sum-note";
+    note.innerHTML = "Mix adds up to <b>100%</b>.";
+  } else {
+    note.className = "sum-note bad";
+    note.innerHTML =
+      "Mix adds up to <b>" + whole(shareSum) + "%</b>, not 100%. " +
+      "Scenario B is computed from the numbers as entered, so it is " +
+      (shareSum < 100 ? "understated." : "overstated.");
+  }
+
+  // Scenario A: every request on Opus, uncached.
+  const perRequestA = costUncached(PRICES.opus, prefix, input, output);
+  const monthlyA = perRequestA * requests * DAYS_PER_MONTH;
+
+  // Scenario B: routed by tier, prefix cached.
+  const rows = ROUTING.map((route, index) => {
+    const share = shares[index];
+    const requestsPerDay = requests * share / 100;
+    const perRequest = costCached(route.price, prefix, input, output, hitRate);
+    return {
+      label: route.price.label,
+      tier: route.tier,
+      share: share,
+      requestsPerDay: requestsPerDay,
+      perRequest: perRequest,
+      monthly: perRequest * requestsPerDay * DAYS_PER_MONTH,
+    };
+  });
+
+  const monthlyB = rows.reduce((total, row) => total + row.monthly, 0);
+  const requestsB = rows.reduce((total, row) => total + row.requestsPerDay, 0);
+  const perRequestB = requestsB > 0 ? monthlyB / (requestsB * DAYS_PER_MONTH) : 0;
+
+  $("monthlyA").textContent = money(monthlyA);
+  $("monthlyB").textContent = money(monthlyB);
+  $("perRequestA").textContent = precise(perRequestA) + " per request";
+  $("perRequestB").textContent = precise(perRequestB) + " per request, blended";
+
+  const saved = monthlyA - monthlyB;
+  const savedPct = monthlyA > 0 ? (saved / monthlyA) * 100 : 0;
+
+  $("savedUsd").textContent = money(saved) + " / month";
+  $("savedPct").textContent = savedPct.toFixed(1) + "%";
+  $("savedNote").textContent =
+    money(saved * 12) + " per year   ·   " +
+    (monthlyB > 0 ? (monthlyA / monthlyB).toFixed(1) + "x cheaper" : "—");
+
+  $("breakdown").innerHTML = rows.map((row) => `
+    <tr>
+      <td class="model">${row.label}<div class="tier">${row.tier}</div></td>
+      <td>${whole(row.share)}%</td>
+      <td>${whole(row.requestsPerDay)}</td>
+      <td>${precise(row.perRequest)}</td>
+      <td>${money(row.monthly)}</td>
+      <td>${monthlyB > 0 ? (row.monthly / monthlyB * 100).toFixed(1) : "0.0"}%</td>
+    </tr>
+  `).join("");
+}
+
+document.querySelectorAll("input").forEach((element) => {
+  element.addEventListener("input", recalculate);
+});
+
+recalculate();
+</script>
+</body>
+</html>

@@ -1,0 +1,2502 @@
+[
+  {
+    "id": "t-0001",
+    "text": "How do I disconnect Jira without losing already synced entries?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0002",
+    "text": "Hi, thanks in advance for the help. How do report filters handle time zones?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0003",
+    "text": "Can you send us a copy of your latest penetration test report?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0004",
+    "text": "CAN I TALK TO A HUMAN?!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0005",
+    "text": "Our finance person is out this week so I am handling it. The Change plan button is greyed out for me, why?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0006",
+    "text": "For context, we are a 12 person design studio on the Pro plan. Can i add a note to an existing time entry? We run about 300 time enteries a week across 8 projects. Screenshot attached.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0007",
+    "text": "We run about 300 time entries a week across 8 projects. If I deactivate a user mid-month am I still charged for that seat? Sorry for the long message.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0008",
+    "text": "TEST?!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0009",
+    "text": "Happy Friday! Small thing to ask. Also, is this a bot or a real person?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0010",
+    "text": "What happens to our data if Acme gets acquired?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0011",
+    "text": "I want a partial refund for the four months we did not use the product at all.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0012",
+    "text": "Do you publish a Terraform proivder?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0013",
+    "text": "Does the CSV export include archived projects? While I have you, how do I export time entries to CSV? Sorry for cramming these together.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0014",
+    "text": "The mobile app crashes on launch, is there a fix? While i have you, why do my repot totlas not match my timesheet? thanx for bearing with me.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0015",
+    "text": "How qiuckly does biling suport respond?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0016",
+    "text": "How do I set up a brand new team? Fix it today or we are moving to another tool.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0017",
+    "text": "How does the utilization report calculate its percentages? Unrelated but how many times do you retry a failed renewal payment? Sorry for cramming these together.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0018",
+    "text": "How do i disconnect Jira without losing alreyd synced enteries?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0019",
+    "text": "How does the utilization repot calculate its percentages?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0020",
+    "text": "Do you work on public holidays?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0021",
+    "text": "Whats the status of ticket 44812?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0022",
+    "text": "i have been a customer for two years and this is how it goes. We were chardged in USD but our contract says EUR, so who covers the convesrion fee? This is costing my team real money.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0023",
+    "text": "how long do invitations stay valid?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0024",
+    "text": "The Change plan button is greyed out for me, why?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0025",
+    "text": "We paid annually, then had to cut the team in half, and you are kepeing the full amount.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0026",
+    "text": "Do you keep backups, and for how long?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0027",
+    "text": "quick question, are you around",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0028",
+    "text": "Client deadline is tomorrow morning. Is the mobile app available on Huawei AppGallery?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0029",
+    "text": "Good morning!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0030",
+    "text": "Which time zone do reports use by default?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0031",
+    "text": "HOW MANY USERS DOES THE FREE PLAN SUPPORT?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0032",
+    "text": "My reenwal payement failed, what happens now?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0033",
+    "text": "thank you so much, that worekd",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0034",
+    "text": "What reports are available?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0035",
+    "text": "QUICK Q?!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0036",
+    "text": "My colleague says it works fine on her account. My refund was marked Completed three weeks ago and the money still has not arrived. Let me know if you need the workspace ID.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0037",
+    "text": "Hello, aynone home?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0038",
+    "text": "How do I disconnect Jira without losing alredy synced enteries?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0039",
+    "text": "quick q And separately, morning. Ticket #90210, any news? Sorry for cramming these together.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0040",
+    "text": "export a report to pdf",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0041",
+    "text": "pleae close my ticket, it is rseolved.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0042",
+    "text": "What data does the audit log actually record?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0043",
+    "text": "You raised my price without any notice and I never agreed to that.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0044",
+    "text": "Our finance person is out this week so i am handling it. How do i set up SAML SSO?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0045",
+    "text": "What is your uptime SLA and do you pay service credits when you breach it?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0046",
+    "text": "If I deactivate a user mid-month am I still chardged for that seat?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0047",
+    "text": "Do you integrate with QuickBooks or Xero? We are evaluating alternatives right now.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0048",
+    "text": "Good morinng, quick one from me. Are you still there?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0049",
+    "text": "I already tried logging out and back in. Can I start and stop a timer directly from Slack? We switched over from another tracker in March. I can send the invoice number if needed.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0050",
+    "text": "I am the workspace Owner if that matters. I was charged twice this month and I want both charges reversed. We switched over from another tracker in March.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0051",
+    "text": "Blocking our payroll run. We downgraded and were still chardged the Pro rate, i want the difference back.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0052",
+    "text": "HELLO I WAS TRANSFERRED HERE FROM SALES",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0053",
+    "text": "JUST CHECKING IN ON MY REQUEST!!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0054",
+    "text": "Where do i find the audit log? And separately, are all day events imported from Google Calendar?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0055",
+    "text": "happy friday! small thing to ask",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0056",
+    "text": "Hello, sorry to bother you with something small. Is there an on premise or self hosted version?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0057",
+    "text": "How do I schedule a report to be emailed?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0058",
+    "text": "Nobody has answered me in four days. Is there a minimum duration for a time entry? I expect a proper answer within 24 hours.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0059",
+    "text": "Seriously? How do I filter a report by billable versus non billable time? We are evaluating alternatives right now.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0060",
+    "text": "We switched over from another tracker in March. Is there a desktop application? We switched over from another tracker in March. Sorry for the long message.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0061",
+    "text": "MY EXPORTS HAVE FAILED FOR FIVE DAYS STRAIGHT THE RETRY DOES NOTHING AND I HAVE AN AUDIT DEADLINE ON FRIDAY!!",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0062",
+    "text": "CAN YOU CONFIRM YOU RECEIVED MY EMAIL???",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0063",
+    "text": "We switched over from another tracker in March. Which Jira issue types can be mapped to time entries? Happy to jump on a call if that is easier.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0064",
+    "text": "What exatcly can a Viewer do? One more thing: how do i restrict signups to my company domain?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0065",
+    "text": "Good morning, quick one from me. Do you supotr SCiM provisioning with Okta?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0066",
+    "text": "Are declined calendar invitations imported?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0067",
+    "text": "WHAT IS THE SUPPORT EMAIL ADDRESS?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0068",
+    "text": "How do I restrict signups to my company domain?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0069",
+    "text": "disconnect jira without losing already synced entries?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0070",
+    "text": "URGENT. How do I request a complete copy of my workspace data?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0071",
+    "text": "check whether my slack connection is healthy?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0072",
+    "text": "This is the third time I am writing about this. I cancelled on day 13 and you are refusing the refund on a technicality.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0073",
+    "text": "Good morning, quick one from me. Daylight svaing shifted all our entries by an hour and the approved timesheets no longer match invoices we already sent to clients.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0074",
+    "text": "pleae treat as high priority. How do I add a VAT number to my invoices?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0075",
+    "text": "What is the difference between Pro and buisness?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0076",
+    "text": "HOW MANY ACTIVE PROJECTS CAN I HAVE ON BASIC!!",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0077",
+    "text": "Is this the right place for billing questions? We are evaluating alternatives right now.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0078",
+    "text": "Where do I find the help docs?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0079",
+    "text": "This started happening after the last app update i think. We bulk invited 40 people, 12 never got the email, and now the invitations have expired. How do i redo this withotu being double chardged? This started happening after the last app update i think.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0080",
+    "text": "GREAT APPRECIATE THE HELP!!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0081",
+    "text": "Are declined caelnder invitations imported?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0082",
+    "text": "i am on macOS with Chrome, latest versoin. How do i exprot a repot to PDF?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0083",
+    "text": "Which browsers do you support?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0084",
+    "text": "How long do you retain deletde data? While I have you, how do I request a complete copy of my workspace data?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0085",
+    "text": "Can you confirm you received my email? Second question, hi, testing if this works.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0086",
+    "text": "Can two people run timers on the same task at once?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0087",
+    "text": "URGENT. What is emergnecy access and how does it work?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0088",
+    "text": "have a phone number i can call?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0089",
+    "text": "i alredy tried logging out and back in. What character encoding does the CSV export use? i am on macOS with Chrome, ltaest version. Sorry for the long message.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0090",
+    "text": "How do I enforce SSO for every member?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0091",
+    "text": "Which calendar events get imported as time entries?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0092",
+    "text": "For context, we are a 12 person design studio on the Pro plan. What happens to our data if Acme gets acquired? i am on macOS with Chrome, latest version. Happy to jump on a call if that is easier.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0093",
+    "text": "I am furious. Can I bulk invite people from a CSV file?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0094",
+    "text": "Can you escalate my tikcet pleae?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0095",
+    "text": "Can I white label the reports with my own company logo?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0096",
+    "text": "test",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0097",
+    "text": "Do you work on public holdiays?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0098",
+    "text": "This is the third time I am writing about this. What time zone is your support team in?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0099",
+    "text": "How many projects do Pro and Business allow?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0100",
+    "text": "How many time entries can one user create per day?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0101",
+    "text": "is there a row limit on exports?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0102",
+    "text": "Who is allowed to change the workspace Owner?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0103",
+    "text": "I am honestly losing patience here. Can we get access to a staging environment for testing?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0104",
+    "text": "How quickly does biling suport repsond?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0105",
+    "text": "Can I get a bulk discount for prepaying three years?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0106",
+    "text": "When is the next major release shipping?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0107",
+    "text": "sorry to bother you Unrelated but sorry, wrong chat.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0108",
+    "text": "This started happening after the last app update i think. How long do approved refunds take to reach my card? i am on macOS with Chrome, latest version. Also, is there any documentation on this?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0109",
+    "text": "How do I permanently delete my workspce?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0110",
+    "text": "why do my hours differ between two",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0111",
+    "text": "My refund was marked Completed three weeks ago and the money still has not arrived.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0112",
+    "text": "How long does a full workspace data export take to preprae?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0113",
+    "text": "Slack says Reconnect required, what do I do?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0114",
+    "text": "thanks",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0115",
+    "text": "find the help docs",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0116",
+    "text": "a live chat somewhere?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0117",
+    "text": "wich Jira issue types can be mapped to time entereis?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0118",
+    "text": "Seriously? sorry to bother you This is costing my team real money.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0119",
+    "text": "if i deactivate a user mid-month am?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0120",
+    "text": "Can you escalate my ticket please?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0121",
+    "text": "WHAT CHARACTER ENCODING DOES THE CSV EXPORT USE!!",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0122",
+    "text": "Our finance person is out this week so I am handling it. How do I map Jira projects to Acme projects? I am the workspace Owner if that matters.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0123",
+    "text": "What is your refund policy? Second question, how do I turn off email notifications?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0124",
+    "text": "Hello, sorry to bother you with something small. We downgraded and were still chardged the Pro rate, I want the difference back.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0125",
+    "text": "is there a desktop application? One more thing: is there a minimun duration for a time entry?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0126",
+    "text": "Hi, thanks in advance for the help. is the site down?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0127",
+    "text": "Hello, sorry to bother you with something small. Who is allowed to change the workspace Owner?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0128",
+    "text": "I am on macOS with Chrome, latest version. How do I map Jira projects to Acme projects? Happy to jump on a call if that is easier.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0129",
+    "text": "I cannot sign in on mobile, what should I try?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0130",
+    "text": "Hi, testnig if this works.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0131",
+    "text": "is this the right place for billing?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0132",
+    "text": "Do you support SCIM provisioning with Okta?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0133",
+    "text": "Can you confirm you received my email? While I have you, thank you so much, that worked",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0134",
+    "text": "This is the third time I am writing about this. ok got it We are evaluating alternatives right now.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0135",
+    "text": "We run about 300 time enteries a week across 8 projects. How do I change the email address on my account? For context, we are a 12 preson design studio on the Pro plan. Screenshot attached.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0136",
+    "text": "How do I export only one project's entries? I want an answer, not a link to the docs.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0137",
+    "text": "Is the site down?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0138",
+    "text": "status page link pleae",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0139",
+    "text": "This is a joke at this point. who do I talk to about my account I expect a proper answer within 24 hours.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0140",
+    "text": "quick question, are you around?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0141",
+    "text": "turn off email notifications",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0142",
+    "text": "the status of ticket 44812?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0143",
+    "text": "How do i connect Jira Cloud?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0144",
+    "text": "Can you send us a copy of your latest penetration test report? Also, do you run training sessions for new teams?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0145",
+    "text": "HOW DO I CONNECT SLACK TO MY WORKSPACE!!",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0146",
+    "text": "Never mind, I figured it out.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0147",
+    "text": "Can we get a dedicated account manager? Fix it today or we are moving to another tool.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0148",
+    "text": "I am the workspace Owner if that matters. How many times does Acme retry a failed Slack notification? I am on macOS with Chrome, latest version. Screenshot attached.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0149",
+    "text": "This started happening after the last app update I think. Can two people run timers on the same task at once? This started happening after the last app update I think.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0150",
+    "text": "IS THE MOBILE APP AVAILABLE ON HUAWEI APPGALLERY!!!",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0151",
+    "text": "Our Jira mapping broke after a project rename and roughly 200 entries now point at the wrong project.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0152",
+    "text": "We are mid audit so accuracy really matters right now. Can I keep the data in my own S3 bucket?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0153",
+    "text": "How do I disconnect Jira without losing already synced entries? Second question, what is emergency access and how does it work?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0154",
+    "text": "Two admins changed the plan at the same time and the workspace is now on Basic with 40 users who cannot log time.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0155",
+    "text": "My renewal payement failed, what happens now?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0156",
+    "text": "How far back can I still edit my entries?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0157",
+    "text": "IS SUPPORT AVAILABLE ON WEEKENDS!!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0158",
+    "text": "Half the team is remote across three time zones. What are the workspace limits? We are mid audit so accuracy really matters right now. Let me know if you need the workspace ID.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0159",
+    "text": "Blocking our payroll run. Can we negotiate a custom contract for 200 seats?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0160",
+    "text": "see my next charge date",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0161",
+    "text": "Good morning, quick one from me. Can we sign a custom DPA with our own legal terms?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0162",
+    "text": "How long do Slack notifications nomrally take to arrive?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0163",
+    "text": "Happy Friday! Small thing to ask. One more thing: what time zone is your support team in? Thanks for bearing with me.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0164",
+    "text": "Nobody has answered me in four days. What is your uptime SLA and do you pay srevice credits when you breach it?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0165",
+    "text": "How do I see active sessions and sign someone out? And separately, can I log time for a date in the past?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0166",
+    "text": "I already tried logging out and back in. Our SSO certificate expired overnight, nobody can log in, and the emergency access account is tied to an employee who left. I already tried logging out and back in. Happy to jump on a call if that is easier.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0167",
+    "text": "This started happening after the last app update I think. Is there a Zapier or Make integration? I checked the help centre first but could not find this. Sorry for the long message.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0168",
+    "text": "who do I talk to about my account",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0169",
+    "text": "If I deactivate a user mid-month am I still charged for that seat?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0170",
+    "text": "Blocking our payroll run. Is there a public roadmap I can follow?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0171",
+    "text": "WHY DO MY MOBILE ENTRIES APPEAR AN HOUR OFF?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0172",
+    "text": "How do I export time entries to CSV?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0173",
+    "text": "How do I turn off email notifications? Unrelated but how do I install the mobile app and sign in? Thanks for bearing with me.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0174",
+    "text": "Can you escalate my ticket please? And separately, ok got it",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0175",
+    "text": "How many times do you retry a failed renewal payment?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0176",
+    "text": "talk to a human",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0177",
+    "text": "We switched over from another tracker in March. How do I install the mobile app and sign in? We switched over from another tracker in March.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0178",
+    "text": "how quickly does billing support respond",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0179",
+    "text": "see active sessions and sign someone out?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0180",
+    "text": "URGENT. What Slack commadns are available?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0181",
+    "text": "Client deadline is tomorrow morning. Do you support SCIM provisioning with Okta?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0182",
+    "text": "i am disputing this invoce with my bank unless you resolve it today.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0183",
+    "text": "Half the team is remote across three time zones. What happens if an invitation expires before it is accepted? We switched over from anohter tracker in March.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0184",
+    "text": "IS THERE AN AFFILIATE PROGRAMME?!",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0185",
+    "text": "Does the Business plan include free Viewer seats?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0186",
+    "text": "How do i connetc Google calender?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0187",
+    "text": "i cehcked the help centre first but could not find this. My invoice shows a tax rate that does not apply in my country. Our finance person is out this week so i am handling it. Sorry for the long message.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0188",
+    "text": "still waitnig",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0189",
+    "text": "Are you still there?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0190",
+    "text": "How do i reset my pasowrd?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0191",
+    "text": "How do I restrict sginups to my company domain?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0192",
+    "text": "Can I change the first day of the week?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0193",
+    "text": "Do you refund the tax portion of the charge as well? I expect a proper answer within 24 hours.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0194",
+    "text": "thanks?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0195",
+    "text": "is annual billing actually cheaper than monthly?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0196",
+    "text": "How do I give someone the Manage billing permission? I want an answer, not a link to the docs.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0197",
+    "text": "how often does the jira sync run?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0198",
+    "text": "Where can I download my past invoices?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0199",
+    "text": "How is my data encrypted at rest?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0200",
+    "text": "This started happening after the last app update I think. Can an approved timesheet be reopened? I am on macOS with Chrome, latest version.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0201",
+    "text": "How do i add a VAT number to my invoices? Unrelated but how do i schedule a repot to be emailde?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0202",
+    "text": "i am on macOS with Chrome, latest version. Our SSO certificate expired overnight, nobody can log in, and the emergency access acount is tied to an employee who left. Sorry for the long message.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0203",
+    "text": "Happy Friday! Small thing to ask.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0204",
+    "text": "Can i lock timesheets after approval? While i have you, how long can i stay offline before enteries have to sync?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0205",
+    "text": "How do I onboard a new hire into the right projects?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0206",
+    "text": "We are mid audit so accuracy realy matters right now. What happens to a user's data when I deactivate them? Our finance person is out this week so I am handling it. Screenshot attached.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0207",
+    "text": "Hello, i was transferred here from sales.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0208",
+    "text": "I checked the help centre first but could not find this. Can you add a Gantt chart view? I already tried logging out and back in. I can send the invoice number if needed.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0209",
+    "text": "How do i filter a repot by billable versus non billabel time? And separately, can i add a note to an existing time entry?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0210",
+    "text": "Blocking our payroll run. Can I connect two Slack workspaces to one Acme workspace?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0211",
+    "text": "How do I connect Slack to my workspace? Also, how do I schedule a report to be emailed?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0212",
+    "text": "Hello team, apologies if this is documented somewhere. Do you refund the tax portion of the charge as well?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0213",
+    "text": "wich data reigons do you offer?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0214",
+    "text": "I am on macOS with Chrome, latest version. Is there a public roadmap I can follow? Our finance person is out this week so I am handling it.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0215",
+    "text": "Whats the status of ticket 44812? While I have you, good morning!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0216",
+    "text": "NEVER MIND, I FIGURED IT OUT.?!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0217",
+    "text": "What information should I include when I contact support?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0218",
+    "text": "Our finance person is out this week so I am handling it. Do you run training sessions for new teams? We are mid audit so accuracy really matters right now.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0219",
+    "text": "I did not get the password reset email, what now?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0220",
+    "text": "Nobody has answered me in four days. still waiting This is costing my team real money.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0221",
+    "text": "DO YOU HAVE A PHONE NUMBER I CAN CALL!!!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0222",
+    "text": "When exactly does a downgrade take effect?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0223",
+    "text": "What is your refund ploicy?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0224",
+    "text": "Can I switch from monthly to annual billing in the middle of a cycle?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0225",
+    "text": "We are mid audit so accuracy really matters right now. How do i install the mobile app and sign in? i am the workspce Owner if that matters.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0226",
+    "text": "What is your refnud policy?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0227",
+    "text": "Time sesnitive, sorry. link to documentation?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0228",
+    "text": "What is the maximum length of a single time entry? Unrelated but how many time enteries can one user create per day? thanx for bearing with me.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0229",
+    "text": "pleae treat as high priortiy. Are you still there?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0230",
+    "text": "Seriously? Do you have a phone number I can call? This is costing my team real money.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0231",
+    "text": "Seriously? Are you planning SOC 2 Type II certification this year? Fix it today or we are moving to another tool.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0232",
+    "text": "Is there a desktop application?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0233",
+    "text": "Blocking our payroll run. Can an approved timesheet be reopened?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0234",
+    "text": "Hi, thanks in advance for the help. Daylight saving shifted all our entries by an hour and the approved timesheets no longer match invoices we already sent to clients.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0235",
+    "text": "What is the deadline for requesting a renfud?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0236",
+    "text": "Do you keep backups, and for how long? Also, why do my hours differ betwene two time zones?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0237",
+    "text": "hello?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0238",
+    "text": "I checked the help centre first but could not find this. Slack says Reconnect required, what do I do?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0239",
+    "text": "Can an approved timesheet be repoened?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0240",
+    "text": "My exoprt failed with an error, what does it mean?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0241",
+    "text": "status page link please",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0242",
+    "text": "What is your usual repsonse time?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0243",
+    "text": "How do I cancel my subscription? While I have you, how do I switch between workspaces?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0244",
+    "text": "Can I import our historical data from Toggl?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0245",
+    "text": "Please treat as high priority. test",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0246",
+    "text": "is the mobile app availabe on Huawei AppGallery?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0247",
+    "text": "I deleted a user and only then realised their six months of time entries went with them. Can this be undone?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0248",
+    "text": "How do I see who on my team is currently tracking time?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0249",
+    "text": "Half the team is remote across three time zones. Does the CSV export include archived projects? We run about 300 time entries a week across 8 projects. Let me know if you need the workspace ID.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0250",
+    "text": "Hi And separately, any update on my ticket?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0251",
+    "text": "My colleague says it works fine on her account. I deleted a user and only then realised their six months of time entries went with them. Can this be undone? Sorry for the long message.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0252",
+    "text": "is there a public roadmap i can follow?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0253",
+    "text": "How do i connect Slack to my workspce?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0254",
+    "text": "your refund policy",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0255",
+    "text": "My export failed with an error, what does it mean?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0256",
+    "text": "How do i map Jira projects to Acme projects?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0257",
+    "text": "how long until someone replies?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0258",
+    "text": "Half the team is remote across three time zones. Does the mobile timer work offline? I am the workspace Owner if that matters. I can send the invoice number if needed.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0259",
+    "text": "How are billable seats counted?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0260",
+    "text": "I moved our workspace to the EU region and now my scheduled reports send totals that do not match the dashboard.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0261",
+    "text": "We are mid audit so accuracy really matters right now. How do I filter a report by billable versus non billable time?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0262",
+    "text": "This is the third time I am writing about this. Do you work on public holidays? Escalate this to a manager please.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0263",
+    "text": "I am honestly losing patience here. Why do my report totals not match my timesheet? Fix it today or we are moving to another tool.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0264",
+    "text": "Do you intergate with QuickBooks or Xero? While i have you, two admins changed the plan at the same time and the workspce is now on Basic with 40 users who cant log time.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0265",
+    "text": "DO YOU HAVE A PUBLIC REST API???",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0266",
+    "text": "I already tried logging out and back in. Can we sign a custom DPA with our own legal terms? We are mid audit so accuracy really matters right now. I can send the invoice number if needed.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0267",
+    "text": "We hit the project limit mid sprint, archiving did not free anything up, and now nobody can start a timer.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0268",
+    "text": "GOOD AFTERNOON, QUICK QUESTION, ARE YOU AROUND?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0269",
+    "text": "Jira sync is failing with an error, how do I debug it?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0270",
+    "text": "Is everything working on your end?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0271",
+    "text": "Hi, testing if this works.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0272",
+    "text": "Can an approved timesheet be reopened? One more thing: can I connect two Slack workspaces to one Acme workspace? Sorry for cramming these together.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0273",
+    "text": "How do I update the credit card on file?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0274",
+    "text": "pleae treat as high priority. Does the CSV export icnlude archived projects?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0275",
+    "text": "wich time zone do reprots use by default?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0276",
+    "text": "Hi there, hope you are having a good week. hi team",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0277",
+    "text": "Can i switch from monthly to annual biling in the middle of a cycle?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0278",
+    "text": "How do i onboard a new hire into the right projects? Unrelated but i cant sign in on mobile, what should i try? Sorry for cramming these together.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0279",
+    "text": "When will you add a Linear integration?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0280",
+    "text": "Great, appreciate the help.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0281",
+    "text": "Do Viewer seats count as billable seats?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0282",
+    "text": "How do I connect Google Calendar?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0283",
+    "text": "Are declined calendar invitations imported? One more thing: how many time entries can one user create per day?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0284",
+    "text": "What is your refund policy?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0285",
+    "text": "Are you still there? Unrelated but status page link please",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0286",
+    "text": "Seriously? How do I remove a user witohut losing thier time entries? I want an answer, not a link to the docs.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0287",
+    "text": "Seriously? Calendar import created entries on top of manually logged time, so every day last month is now double counted. I expect a proper answer within 24 hours.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0288",
+    "text": "What is the workspace ID and where do I find it?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0289",
+    "text": "Can i connect two Slack workspcaes to one Acme workspce?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0290",
+    "text": "What reports are availabe? Second question, what character encoding does the CSV exprot use?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0291",
+    "text": "I already tried logging out and back in. Can I get a bulk discount for prepaying three years? Our finance person is out this week so I am handling it.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0292",
+    "text": "Client deadline is tomorrow morning. How many active projects can I have on Basic?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0293",
+    "text": "THE ANNUAL CHARGE HIT MY CARD A FULL MONTH EARLY. EXPLAIN THIS.!!!",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0294",
+    "text": "Hello team, apologies if this is documented somewhere. Is Acme having an outage right now?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0295",
+    "text": "Where do I find the audit log?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0296",
+    "text": "How do i remove a user without losign thier time enteries?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0297",
+    "text": "How do I set up a brand new team? And separately, what is the difference between Pro and Business?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0298",
+    "text": "My calendar events stopped importing, what should I check first?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0299",
+    "text": "What information should i include when i contact supotr?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0300",
+    "text": "Do you refund the tax portion of the charge as well?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0301",
+    "text": "We switched over from another tracker in March. If I reconnect Google Calendar will past imports be duplicated? Screenshot attached.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0302",
+    "text": "CAN YOU COMPLETE OUR VENDOR SECURITY QUESTIONNAIRE BY FRIDAY???",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0303",
+    "text": "Why do my hours differ between two time zones?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0304",
+    "text": "i was transferred here from sales?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0305",
+    "text": "My timer will not stop, what do I do?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0306",
+    "text": "Good afternoon, quick quesiton, are you around?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0307",
+    "text": "what are the workspace limits?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0308",
+    "text": "Hey there, are you availabe right now? i expect a proper answer within 24 hours.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0309",
+    "text": "For context, we are a 12 person design studio on the Pro plan. Do upgrades charge me immediately or at renewal? My colleague says it works fine on her account.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0310",
+    "text": "I need you to waive the charge for seats a colleague added by mistake.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0311",
+    "text": "I already tried logging out and back in. Are all day events imported from Google Calendar? This started happening after the last app update I think.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0312",
+    "text": "Hello, sorry to bother you with something small. How do I set up SAML SSO?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0313",
+    "text": "still waiting?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0314",
+    "text": "Hey there, are you available right now?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0315",
+    "text": "I already tried logging out and back in. Do you publish a Terraform provider? This started happening after the last app update I think. Let me know if you need the workspace ID.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0316",
+    "text": "link to documentation?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0317",
+    "text": "Does the Business plan include free Viewer seats? Second question, how much is the Basic plan per user annually?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0318",
+    "text": "Can I bulk invtie people from a CSV file?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0319",
+    "text": "DO YOU OFFER A NON PROFIT OR EDUCATION DISCOUNT???",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0320",
+    "text": "How long can i stay offline befroe entries have to sync?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0321",
+    "text": "morning. ticket #90210, any news?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0322",
+    "text": "HOW LONG IS DETAILED HISTORY KEPT ON THE FREE PLAN?!",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0323",
+    "text": "rename my workspace",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0324",
+    "text": "Sorry, wrong chat.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0325",
+    "text": "How long can I stay offline before entries have to sync?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0326",
+    "text": "just checking in on my request",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0327",
+    "text": "Which broswers do you suport?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0328",
+    "text": "Are all day events imported from Google Calendar?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0329",
+    "text": "Hi there, hope you are having a good week. When will you add a Linear integration?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0330",
+    "text": "Hello, sorry to bother you with something small. How do I connect Slack to my workspace?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0331",
+    "text": "STILL WAITING",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0332",
+    "text": "Half the team is reomte across three time zones. How do i add a VAT number to my invoices? We switched over from another tracker in March. Also, is there any documentation on this?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0333",
+    "text": "Can you confirm you received my email?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0334",
+    "text": "Can scheduled reports be sent to people outside my workspce?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0335",
+    "text": "How do I see active sessions and sign someone out?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0336",
+    "text": "Seriously? What is the workspace ID and where do I find it? This is costing my team real money.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0337",
+    "text": "The timer would not stop, i force quit the app, and now i have a 47 hour entry that i cant edit or delete.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0338",
+    "text": "Can I talk to a human?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0339",
+    "text": "add a vat number to my invoices",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0340",
+    "text": "How quickly does technical support respond? Second question, why do my hours differ between two time zones?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0341",
+    "text": "What time zone is your suprot team in?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0342",
+    "text": "Absolutely unacceptable. How do I permanently delete my workspace?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0343",
+    "text": "Your system charged a card I removed from the account six months ago.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0344",
+    "text": "How long is detailed history kept on the Free plan? While i have you, how much is the Basic plan per user annually? thanx for bearing with me.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0345",
+    "text": "Do you refund unused seats or unused days?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0346",
+    "text": "How do i set up a brand new team?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0347",
+    "text": "Nobody has answered me in four days. What roles exist in Acme Timesheets?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0348",
+    "text": "Are all day events imported from Google calender?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0349",
+    "text": "keep backups, and for how long?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0350",
+    "text": "Why do my mobile enteries appear an hour off? Also, can two people run timers on the same task at once?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0351",
+    "text": "How many times do you retry a failed renewal payement?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0352",
+    "text": "For context, we are a 12 person design studio on the Pro plan. How do I permanently delete my workspace? I can send the invoice number if needed.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0353",
+    "text": "After we enforced SSO three users were locked out, and one of them was our only biling admin. How do we recover? Also, do you run a bug bounty programme?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0354",
+    "text": "WHAT IS THE SUPPORT EMAIL ADDRESS!!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0355",
+    "text": "The mobile app synced offline entries twice so everything is duplicated, and the approvals are already locked. While I have you, can you send us a copy of your latest penetration test report? Sorry for cramming these together.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0356",
+    "text": "close my ticket, it is resolved",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0357",
+    "text": "what are your support hours",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0358",
+    "text": "I have been a customer for two years and this is how it goes. Where do I find the audit log?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0359",
+    "text": "I am the workspace Owner if that matters. Where can I download my past invoices? I already tried logging out and back in. Happy to jump on a call if that is easier.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0360",
+    "text": "Can I get a bulk discount for prepaying three years? Unrelated but can we get access to a staigng environment for testing?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0361",
+    "text": "For context, we are a 12 person design studio on the Pro plan. i want a partial refnud for the four months we did not use the product at all. i am the workspce Owner if that matters.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0362",
+    "text": "I already tried logging out and back in. Which browsers do you support? We run about 300 time entries a week across 8 projects. Happy to jump on a call if that is easier.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0363",
+    "text": "Where do i see my next chrage date?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0364",
+    "text": "How do I install the mobile app and sign in?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0365",
+    "text": "We switched over from another tracker in March. Can we get a dedicated account manager?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0366",
+    "text": "Can I open the XLSX export in Google Sheets without issues?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0367",
+    "text": "What roles exist in Acme Timesheets?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0368",
+    "text": "We are mid audit so accuracy realy matters right now. What is emergency access and how does it work? We are mid audit so accuracy realy matters right now. Happy to jump on a call if that is easire.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0369",
+    "text": "Hi there, hope you are havign a good week. What happens to our data if Acme gets acquired?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0370",
+    "text": "AFTER WE ENFORCED SSO THREE USERS WERE LOCKED OUT, AND ONE OF THEM WAS OUR ONLY BILLING ADMIN. HOW DO WE RECOVER?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0371",
+    "text": "How many times does Acme retry a failed Slack notification?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0372",
+    "text": "This is the third time i am writing about this. What information should i include when i contact suport?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0373",
+    "text": "when are you open",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0374",
+    "text": "Do upgrades charge me immediatly or at renewal?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0375",
+    "text": "who do i talk to about my acount",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0376",
+    "text": "I am the workspace Owner if that matters. Do you refund unused seats or unused days? We switched over from another tracker in March. Happy to jump on a call if that is easier.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0377",
+    "text": "Can I get a webhook fired when a timer stops? Second question, do you have a public REST API?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0378",
+    "text": "Is Acme having an outage right now?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0379",
+    "text": "the change plan button is greyed out",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0380",
+    "text": "thanx!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0381",
+    "text": "If I reconnect Google Calendar will past imports be duplicated?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0382",
+    "text": "Are taxes included in the listed prices?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0383",
+    "text": "What is the workspace ID and where do I find it? While I have you, how do I approve my team's timesheets?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0384",
+    "text": "hi team",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0385",
+    "text": "Nobody has answered me in four days. How do I invite my whole team at once?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0386",
+    "text": "Can I add a note to an existing time entry?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0387",
+    "text": "i am the workspce Owner if that matters. The mobiel app crashes on launch, is there a fix? Happy to jump on a call if that is easier.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0388",
+    "text": "How do I cancel my subscribtion?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0389",
+    "text": "Is there a minimum duration for a time entry?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0390",
+    "text": "Does the Slack inetgration work in Slack Connect channels?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0391",
+    "text": "anyone home",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0392",
+    "text": "GOOD AFTERNOON QUICK QUESTION ARE YOU AROUND!!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0393",
+    "text": "Hi, thanks in advance for the help. Is there a public roadmap I can follow?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0394",
+    "text": "How do I change the email address on my accuont?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0395",
+    "text": "is support available on weekends",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0396",
+    "text": "how many users does the free plan",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0397",
+    "text": "What character encoding does the CSV export use?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0398",
+    "text": "Our Jira mapping broke after a project rename and roughly 200 enteries now point at the wrong project.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0399",
+    "text": "Does the trial require a credti card up front?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0400",
+    "text": "Is there a live chat somewhere?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0401",
+    "text": "i already tried logging out and back in. Where can i download my past invoices? i can send the invoice number if needed.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0402",
+    "text": "Does the Slack integration work in Slack Connect channels?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0403",
+    "text": "We switched over from another trcaker in March. Calendar import created entries on top of manually logged time, so every day last month is now double counted. Also, is there any documentation on this?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0404",
+    "text": "Does the Slack integartion work in Slack Connect channels?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0405",
+    "text": "How do i invite my whole team at once? Unrelated but how do i approve my team's timesheets?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0406",
+    "text": "Absolutely unacceptable. Is there an affiliate programme? Fix it today or we are moving to another tool.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0407",
+    "text": "Is suport availabel on weekends?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0408",
+    "text": "Time sensitive, sorry. How does the utilization report calculate its percentages?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0409",
+    "text": "Time sensitive, sorry. How do I switch between workspaces?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0410",
+    "text": "Do you have a partner or reseller programme? While I have you, we downgraded and were still charged the Pro rate, I want the difference back. Sorry for cramming these together.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0411",
+    "text": "The mobile app crashes on launch, is there a fix?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0412",
+    "text": "Do you refnud unused seats or unused days?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0413",
+    "text": "just checking in on my reqeust",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0414",
+    "text": "You charged me after I cancelled. I want a full refund and an explanation.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0415",
+    "text": "share a report link with a client?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0416",
+    "text": "Why do my report totals not match my timesheet?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0417",
+    "text": "Good morning, quick one from me. Your system chardged a card i removed from the acount six montsh ago.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0418",
+    "text": "LINK TO DOCUMENTATION?!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0419",
+    "text": "Do you refund the tax portion of the charge as well? One more thing: can I pay by bank transfer instead of a card? Thanks for bearing with me.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0420",
+    "text": "Can i connect two Slack workspaces to one Acme workspace?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0421",
+    "text": "How do i onboadr a new hire into the right projects?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0422",
+    "text": "How long is the Pro trial?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0423",
+    "text": "Hello team, apologies if this is documented somewhere. Do you have a partner or reseller programme?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0424",
+    "text": "How long do Slack notifications normally take to arrive?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0425",
+    "text": "is this the right place for billing",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0426",
+    "text": "what are your support hours?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0427",
+    "text": "i am honestly losing patience here. Do you have a phone number i can call? i want an answer, not a link to the docs.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0428",
+    "text": "I checked the help centre first but could not find this. Slack disconnected, then Jira stopped syncing, and now half my team's entries from last week are missing. Where do I even start? Screenshot attached.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0429",
+    "text": "We run about 300 time enteries a week across 8 projects. How does the utilization repot calculate its percnetages?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0430",
+    "text": "Can you confirm you received my email? Unrelated but what time zone is your support team in?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0431",
+    "text": "Whats the status of ticket 44812? One more thing: is the site down?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0432",
+    "text": "What is emergency access and how does it work? Escalate this to a manager please.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0433",
+    "text": "i am on macOS with Chrome, latest version. i clicked Start timer twice in Slack, did i create two timers?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0434",
+    "text": "Any update on my ticket?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0435",
+    "text": "following up again on this",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0436",
+    "text": "is acme having an outage right now",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0437",
+    "text": "What data does the audit log actually rceord?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0438",
+    "text": "I have been a customer for two years and this is how it goes. How do I approve my team's timesheets? This is costing my team real money.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0439",
+    "text": "How do I approve my team's timesheets?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0440",
+    "text": "This started happening after the last app update i think. Can i switch from monthly to annual biling in the middle of a cycle? i can send the inovce number if needed.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0441",
+    "text": "Is this a bot or a real person? Escalate this to a manager please.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0442",
+    "text": "Do you refnud the tax portion of the charge as well?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0443",
+    "text": "never mind, i figured it out",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0444",
+    "text": "We were charged in USD but our contract says EUR, so who covers the conversion fee?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0445",
+    "text": "Can I keep the data in my own S3 bucket? Second question, i was charged twice this month and I want both charges reversed. Two birds one stone.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0446",
+    "text": "wich time zone do reports use by default? One more thing: my timer will not stop, what do I do? Two birds one stone.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0447",
+    "text": "Can I pay by bank transfre instead of a card?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0448",
+    "text": "Hi, thanks in advance for the help. Which browsers do you support?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0449",
+    "text": "How do I reset my password? And separately, which browsers do you support? Thanks for bearing with me.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0450",
+    "text": "Slack disconnected, then Jira stopped syncing, and now half my team's enteries from last week are missing. Where do i even start? Also, what is your uptmie SLA and do you pay service credits when you breach it?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0451",
+    "text": "sorry to bother you",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0452",
+    "text": "How does daylight saving time affect my entries? And separately, can I have several workspaces under one account?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0453",
+    "text": "What happnes to my workspce when the trial ends?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0454",
+    "text": "CAN I HAVE SEVERAL WORKSPACES UNDER ONE ACCOUNT!!!",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0455",
+    "text": "Hey there, are you available right now? While I have you, thanks!",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0456",
+    "text": "What is the deadline for requesting a refund?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0457",
+    "text": "What Slack commnads are availabe?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0458",
+    "text": "What time zone is your support team in?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0459",
+    "text": "Do you have a phone number I can call?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0460",
+    "text": "The annual charge hit my card a full month early. Explain this.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0461",
+    "text": "Nobody has answered me in four days. Do you run a bug bounty programme? Fix it today or we are moving to another tool.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0462",
+    "text": "Blocking our payroll run. is there an on premise or self hosted version?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0463",
+    "text": "jira sync is failing with an error,",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0464",
+    "text": "Our finance person is out this week so I am handling it. How do I switch between workspaces? My colleague says it works fine on her account. Let me know if you need the workspace ID.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0465",
+    "text": "Can we get access to a staging environment for testing?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0466",
+    "text": "Seriously? Did you get my last message?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0467",
+    "text": "i dleeted a user and only then realised thier six months of time enteries went with them. Can this be undone?",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0468",
+    "text": "Can I log time for a date in the past? Also, do you refund unused seats or unused days?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0469",
+    "text": "If I cancel do I keep access until the end of the paid period?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0470",
+    "text": "i am furious. i was billed for 30 seats but we only have 22 active users. Fix this.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0471",
+    "text": "What happens if an invitation expires before it is accepted?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0472",
+    "text": "who do i talk to about my?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0473",
+    "text": "How long can I stay offline before entries have to sync? And separately, slack says Reconnect required, what do I do?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0474",
+    "text": "is there a desktop applictaion?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0475",
+    "text": "Do you have a phone numebr i can call?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0476",
+    "text": "Seriously? How long do Slack notifications normally take to arrive? Escalate this to a manager pleae.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0477",
+    "text": "how long do slack notifications normally take?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0478",
+    "text": "Client deadline is tomorrow morning. We hit the project limit mid sprint, archiving did not free anything up, and now nobody can start a timer.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0479",
+    "text": "My exprot failed with an error, what does it mean? While i have you, what is the maximum length of a singel time entry?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0480",
+    "text": "Please treat as high priority. Can I lock timesheets after approval?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0481",
+    "text": "How much is the Basic plan per user anunally?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0482",
+    "text": "Can you escalate my ticket pleae?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0483",
+    "text": "Which invoice number do I give you for a refund request?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0484",
+    "text": "How many projects do Pro and Business allow? Also, are taxes included in the listed prices? Thanks for bearing with me.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0485",
+    "text": "Hello, anyone home? While I have you, can I talk to a human?",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0486",
+    "text": "Are declined calendar invitations imported? Also, can I switch from monthly to annual billing in the middle of a cycle? Sorry for cramming these together.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0487",
+    "text": "What happens to my schedueld reports if i downgrade?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0488",
+    "text": "My colleague says it works fine on her account. My exports have failed for five days straight, the retry does nothing, and I have an audit deadline on Friday. We are mid audit so accuracy really matters right now. I can send the invoice number if needed.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0489",
+    "text": "Can scheduled reports be sent to people outside my workspace? Also, if I cancel do I keep access until the end of the paid period? Thanks for bearing with me.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0490",
+    "text": "Can I bulk invite people from a CSV file? Fix it today or we are moving to another tool.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0491",
+    "text": "I checked the help centre first but could not find this. Can I share a report link with a client? For context, we are a 12 person design studio on the Pro plan. Let me know if you need the workspace ID.",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0492",
+    "text": "How is my data encrypted at rest? Second question, how many users does the Free plan support?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0493",
+    "text": "Hi",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0494",
+    "text": "I am the workspace Owner if that matters. Can I white label the reports with my own company logo? Happy to jump on a call if that is easier.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0495",
+    "text": "Jira sync is faliing with an error, how do I debug it?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0496",
+    "text": "What are your supoprt hours? One more thing: hi Two birds one stone.",
+    "expected_tier": "trivial"
+  },
+  {
+    "id": "t-0497",
+    "text": "How does the utilization report calculate its percentages?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0498",
+    "text": "My refnud was marked Completed three weeks ago and the money still has not arrived.",
+    "expected_tier": "hard"
+  },
+  {
+    "id": "t-0499",
+    "text": "Does the trial require a credit card up front?",
+    "expected_tier": "standard"
+  },
+  {
+    "id": "t-0500",
+    "text": "Following up again on this.",
+    "expected_tier": "trivial"
+  }
+]

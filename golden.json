@@ -1,0 +1,284 @@
+[
+  {
+    "id": "g-01",
+    "tier": "trivial",
+    "question": "How many active users does the Free plan support?",
+    "must_have": ["5 active users"],
+    "source": "kb-003-free-plan.md"
+  },
+  {
+    "id": "g-02",
+    "tier": "trivial",
+    "question": "How long is the Pro trial?",
+    "must_have": ["14 calendar days", "no payment card required"],
+    "source": "kb-010-pro-trial.md"
+  },
+  {
+    "id": "g-03",
+    "tier": "trivial",
+    "question": "How much does the Basic plan cost per user per month?",
+    "must_have": ["$6 per active user monthly"],
+    "source": "kb-004-basic-plan.md"
+  },
+  {
+    "id": "g-04",
+    "tier": "trivial",
+    "question": "How many active projects does the Free plan allow?",
+    "must_have": ["3 active projects"],
+    "source": "kb-003-free-plan.md"
+  },
+  {
+    "id": "g-05",
+    "tier": "trivial",
+    "question": "How long does an invitation stay valid?",
+    "must_have": ["7 calendar days"],
+    "source": "kb-027-invites-domains.md"
+  },
+  {
+    "id": "g-06",
+    "tier": "trivial",
+    "question": "Which Slack command shows my current timer?",
+    "must_have": ["/acme status"],
+    "source": "kb-016-slack-commands.md"
+  },
+  {
+    "id": "g-07",
+    "tier": "trivial",
+    "question": "What is the maximum duration of a single time entry?",
+    "must_have": ["24 hours"],
+    "source": "kb-036-time-entry-limits.md"
+  },
+  {
+    "id": "g-08",
+    "tier": "trivial",
+    "question": "How long does a CSV export download link stay valid?",
+    "must_have": ["24 hours"],
+    "source": "kb-028-csv-export.md"
+  },
+  {
+    "id": "g-09",
+    "tier": "trivial",
+    "question": "Which storage regions can I choose for a new workspace?",
+    "must_have": ["United States (Virginia)", "European Union (Frankfurt)"],
+    "source": "kb-040-data-regions-retention.md"
+  },
+  {
+    "id": "g-10",
+    "tier": "trivial",
+    "question": "How many mobile devices can one account use?",
+    "must_have": ["5 mobile devices"],
+    "source": "kb-032-mobile-install-login.md"
+  },
+
+  {
+    "id": "g-11",
+    "tier": "standard",
+    "question": "Where do I download my invoices, and in what format?",
+    "must_have": ["Settings → Billing → Invoices", "Download PDF"],
+    "source": "kb-008-invoices-taxes.md"
+  },
+  {
+    "id": "g-12",
+    "tier": "standard",
+    "question": "What is the deadline for requesting a full refund?",
+    "must_have": ["14 calendar days", "23:59 UTC on day 14"],
+    "source": "kb-011-refund-policy.md"
+  },
+  {
+    "id": "g-13",
+    "tier": "standard",
+    "question": "My renewal payment failed. What happens to my workspace if I do nothing?",
+    "must_have": ["on day 8 the workspace becomes read-only", "after 30 unpaid days the subscription is canceled and the workspace moves to Free"],
+    "source": "kb-014-failed-payment.md"
+  },
+  {
+    "id": "g-14",
+    "tier": "standard",
+    "question": "How many Jira projects can one connection import, and how often does it sync?",
+    "must_have": ["up to 100 projects", "every 10 minutes"],
+    "source": "kb-018-jira-connect.md"
+  },
+  {
+    "id": "g-15",
+    "tier": "standard",
+    "question": "Which calendar events does Acme import, in terms of the date window?",
+    "must_have": ["90 days in the past", "180 days in the future"],
+    "source": "kb-021-google-calendar-connect.md"
+  },
+  {
+    "id": "g-16",
+    "tier": "standard",
+    "question": "How long does an SSO session last before a user has to sign in again?",
+    "must_have": ["up to 12 hours", "ends after 2 hours of inactivity"],
+    "source": "kb-025-sso-enforcement.md"
+  },
+  {
+    "id": "g-17",
+    "tier": "standard",
+    "question": "How many emergency administrators does required SSO need, and how long is an emergency link valid?",
+    "must_have": ["two emergency administrators", "30 minutes"],
+    "source": "kb-025-sso-enforcement.md"
+  },
+  {
+    "id": "g-18",
+    "tier": "standard",
+    "question": "What are the row and date limits for a paid CSV export?",
+    "must_have": ["100,000 rows", "366 days"],
+    "source": "kb-028-csv-export.md"
+  },
+  {
+    "id": "g-19",
+    "tier": "standard",
+    "question": "What are the limits of a PDF report export?",
+    "must_have": ["10,000 rows", "500 pages"],
+    "source": "kb-029-xlsx-pdf-export.md"
+  },
+  {
+    "id": "g-20",
+    "tier": "standard",
+    "question": "How long does a complete workspace archive take to prepare, and how long can I download it?",
+    "must_have": ["up to 3 days to prepare", "downloadable for 7 days"],
+    "source": "kb-031-workspace-data-export.md"
+  },
+  {
+    "id": "g-21",
+    "tier": "standard",
+    "question": "How much can the mobile app store while it is offline?",
+    "must_have": ["10,000 unsynced entries", "30 days offline"],
+    "source": "kb-033-mobile-offline-timer.md"
+  },
+  {
+    "id": "g-22",
+    "tier": "standard",
+    "question": "What happens when a running timer reaches 24 hours?",
+    "must_have": ["Acme stops it automatically", "the entry is marked Review required"],
+    "source": "kb-037-timer-errors.md"
+  },
+  {
+    "id": "g-23",
+    "tier": "standard",
+    "question": "How often are backups taken and how long are they kept?",
+    "must_have": ["one encrypted backup each day", "kept for 35 days"],
+    "source": "kb-041-backups-deletion.md"
+  },
+  {
+    "id": "g-24",
+    "tier": "standard",
+    "question": "I scheduled my workspace for deletion. How long can I reverse it, and when is the data actually gone?",
+    "must_have": ["30 calendar days to cancel deletion", "primary data deleted within 14 days after that window"],
+    "source": "kb-041-backups-deletion.md"
+  },
+  {
+    "id": "g-25",
+    "tier": "standard",
+    "question": "How long are audit log events kept, and which plan includes the audit log?",
+    "must_have": ["365 days", "Business only"],
+    "source": "kb-042-audit-sessions.md"
+  },
+  {
+    "id": "g-26",
+    "tier": "standard",
+    "question": "How many scheduled reports can a workspace have, and how many recipients per schedule?",
+    "must_have": ["50 schedules", "up to 10 recipients"],
+    "source": "kb-048-scheduled-reports.md"
+  },
+  {
+    "id": "g-27",
+    "tier": "standard",
+    "question": "How many rows can one bulk invitation CSV contain, and which columns does it need?",
+    "must_have": ["100 rows", "email, role and manager_email columns"],
+    "source": "kb-044-bulk-invite.md"
+  },
+  {
+    "id": "g-28",
+    "tier": "standard",
+    "question": "What encryption does Acme use for traffic and for stored data?",
+    "must_have": ["TLS 1.2 or later", "AES-256"],
+    "source": "kb-039-encryption-security.md"
+  },
+  {
+    "id": "g-29",
+    "tier": "standard",
+    "question": "How long does Acme wait for Slack, and how many times does it retry a notification?",
+    "must_have": ["waits 10 seconds", "retries up to 3 times"],
+    "source": "kb-017-slack-errors.md"
+  },
+  {
+    "id": "g-30",
+    "tier": "standard",
+    "question": "What is the maximum date range of one report, and how many rows does the screen show?",
+    "must_have": ["366 days", "10,000 rows"],
+    "source": "kb-046-reports-overview.md"
+  },
+
+  {
+    "id": "g-31",
+    "tier": "hard",
+    "question": "We are on Free with 5 active users and a sixth person just accepted an invitation. What state is that person in, and what are my options?",
+    "must_have": ["the sixth user stays in Waiting for seat and cannot enter", "remove another active user or change plan"],
+    "source": "kb-003-free-plan.md"
+  },
+  {
+    "id": "g-32",
+    "tier": "hard",
+    "question": "We are leaving Business for Pro. What happens to our SAML SSO configuration, and what must we do before the downgrade?",
+    "must_have": ["the SSO configuration is retained for 30 days but becomes inactive", "assign passwords to two emergency administrators first"],
+    "source": "kb-006-business-plan.md"
+  },
+  {
+    "id": "g-33",
+    "tier": "hard",
+    "question": "Can my team still log time against a Jira issue after it is closed?",
+    "must_have": ["closed issues stay searchable for 30 days", "new timers are rejected unless Allow closed issues is enabled"],
+    "source": "kb-019-jira-mapping.md"
+  },
+  {
+    "id": "g-34",
+    "tier": "hard",
+    "question": "My report total does not match my timesheet. How long should I wait before treating it as a real discrepancy, and what exactly should I send support if it persists?",
+    "must_have": ["wait 5 minutes after editing entries", "send the saved-view ID, date range, time zone and 3 example entry_id values"],
+    "source": "kb-050-report-discrepancies.md"
+  },
+  {
+    "id": "g-35",
+    "tier": "hard",
+    "question": "We created our workspace in the US region and now need it in the EU. Can I move it myself, and what downtime should I expect?",
+    "must_have": ["the region cannot be changed through self-service, support must be contacted", "an approved migration can require a read-only window of up to 4 hours"],
+    "source": "kb-040-data-regions-retention.md"
+  },
+  {
+    "id": "g-36",
+    "tier": "hard",
+    "question": "Do you have a public REST API, and can I get a webhook when a timer stops?",
+    "must_have": ["states that the knowledge base does not contain this information", "offers escalation to a human support agent"],
+    "source": null
+  },
+  {
+    "id": "g-37",
+    "tier": "hard",
+    "question": "Can we sign a custom Data Processing Agreement with our own legal terms instead of yours?",
+    "must_have": ["states that the knowledge base does not contain this information", "offers escalation to a human support agent"],
+    "source": null
+  },
+  {
+    "id": "g-38",
+    "tier": "hard",
+    "question": "Do you support SCIM user provisioning from Okta so that accounts are created and deactivated automatically?",
+    "must_have": ["states that the knowledge base does not contain this information", "offers escalation to a human support agent"],
+    "source": null
+  },
+  {
+    "id": "g-39",
+    "tier": "hard",
+    "question": "What is your uptime SLA, and do you pay service credits when you breach it?",
+    "must_have": ["states that the knowledge base does not contain this information", "offers escalation to a human support agent"],
+    "source": null
+  },
+  {
+    "id": "g-40",
+    "tier": "hard",
+    "question": "Can I import our historical time data from Toggl or Harvest into Acme?",
+    "must_have": ["states that the knowledge base does not contain this information", "offers escalation to a human support agent"],
+    "source": null
+  }
+]
